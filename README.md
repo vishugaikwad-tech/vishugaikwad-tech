@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi 👋 I'm Vishwanath Gaikwad
 
-<!--
-**vishugaikwad-tech/vishugaikwad-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring IT Professional  
+💻 Currently Learning Python & Data Analytics  
+📊 Interested in SAP | Cloud | DevOps  
+📍 Pune, India  
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- Python (Beginner)
+- SQL (Learning)
+- Git & GitHub
+- MS Excel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently Working On
+- Python projects
+- Building my GitHub portfolio
+
+## 📫 Connect with Me
+LinkedIn: (www.linkedin.com/in/vishwanath-gaikwad-366564219)
+Email: (vishwanathgaikwad0358@gmail.com)
